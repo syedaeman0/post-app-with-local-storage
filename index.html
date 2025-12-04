@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>POST APP (LOCAL STORAGE)</title>
+</head>
+
+<body>
+  <!-- FORM -->
+  <div class="login-container">
+    <form>
+      <fieldset class="fieldset">
+        <legend class="legend">LOG IN</legend>
+         <label class="tittle" for="name">Name:
+          <input class="field" type="text" name="name" id="name" placeholder="Name"
+            required=""></label><br><br>
+        <label class="tittle" for="email">Email:
+          <input class="field" type="email" name="email" id="email" placeholder="abc@gmail.com"
+            required="" value="abc@gmail.com"></label><br><br>
+        <label class="tittle" for="Password">Password:
+          <input class="field" type="password" placeholder="Password" required=""></label><br><br>
+        <button class="button" onclick="login()" type="button">log in</button>
+      </fieldset>
+    </form>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
